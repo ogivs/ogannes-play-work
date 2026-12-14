@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#0b1020"><title>Игры — Ogannes Play &amp; Work</title><link rel="stylesheet" href="css/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><img src="img/logo.png" alt="Логотип"><span>OGANNES PLAY<small>&amp; WORK</small></span></a><nav class="nav"><a href="index.html" >Главная</a><a href="about.html" >Обо мне</a><a href="blog.html" >Блог</a><a href="games.html" class="active">Игры</a><a href="contact.html" >Контакты</a></nav></div></header><main class="main"><div class="container"><div class="page-intro"><div class="eyebrow">Мой игровой список</div><h1 class="page-title">Любимые игры</h1><p>Проекты, в которые хочется возвращаться снова и снова.</p></div><section class="game-list"><article class="game-item"><img src="img/game-witcher3.jpg" alt="The Witcher 3: Wild Hunt"><div class="game-info"><div class="eyebrow">RPG · OPEN WORLD</div><h2>The Witcher 3: Wild Hunt</h2><p>Одна из моих любимых RPG с глубоким сюжетом и проработанным миром. Обожаю квесты и атмосферу этой игры.</p></div></article><article class="game-item"><img src="img/game-hollowknight.webp" alt="Hollow Knight"><div class="game-info"><div class="eyebrow">INDIE · METROIDVANIA</div><h2>Hollow Knight</h2><p>Атмосферная метроидвания с красивой графикой и сложными боссами. Идеально для любителей челленджей.</p></div></article></section>
+<section class="arcade-section" aria-labelledby="arcade-title">
+  <div class="section-heading"><div><div class="eyebrow">Мини-игра прямо в блоге</div><h2 id="arcade-title">NEON REFLEX</h2></div><p>Проверь свою реакцию за 20 секунд</p></div>
+  <div class="arcade-card">
+    <div class="arcade-topline"><span class="arcade-tag">ARCADE / 001</span><span class="arcade-instructions">Нажимай на светящуюся цель как можно быстрее</span></div>
+    <div class="arcade-stats" aria-live="polite">
+      <div class="stat-box"><span>СЧЁТ</span><strong id="game-score">0</strong></div>
+      <div class="stat-box"><span>ВРЕМЯ</span><strong id="game-time">20</strong></div>
+      <div class="stat-box"><span>РЕКОРД</span><strong id="game-best">0</strong></div>
+    </div>
+    <div class="game-arena" id="game-arena" aria-label="Игровое поле. Нажимай на появляющуюся цель." aria-describedby="game-status">
+      <div class="arena-message" id="arena-message"><span class="arena-icon">✦</span><strong>Готов проверить реакцию?</strong><span>Нажми «Начать игру», чтобы запустить таймер</span></div>
+      <button class="game-target" id="game-target" type="button" aria-label="Попасть по цели" hidden></button>
+    </div>
+    <div class="arcade-controls"><button class="button" id="game-start" type="button">Начать игру</button><button class="button secondary" id="game-reset" type="button">Сбросить</button><p id="game-status" class="game-status" role="status">Игра готова к запуску.</p></div>
+    <p class="arcade-footnote">Правило простое: за 20 секунд набери как можно больше очков. После окончания раунд можно начать заново.</p>
+  </div>
+</section>
+</div></main><footer class="site-footer">© 2026 <strong>Ogannes Play &amp; Work</strong>. Личный блог об играх, работе и вдохновении.</footer><script src="js/main.js"></script><script src="js/game.js"></script></body></html>
